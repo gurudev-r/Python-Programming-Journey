@@ -6,7 +6,7 @@ A beginner-friendly collection of Python programs, coding exercises, and problem
 
 ## 📚 Repository Structure
 
-```text
+```text:
 Python-Programming-Journey/
 ├── Basics/
 ├── Loops/
